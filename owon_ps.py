@@ -71,7 +71,7 @@ class OwonPowerSupply:
         return float(self.send("VOLTage?"))
 
     def set_voltage_limit(self, voltage):
-        return self.send(f"VOLTage:LIMit {voltage:.3f}")
+        return self.send(f"VOLTage:LIMit {voltage:.3f}") # min 1V
 
     def get_voltage_limit(self):
         return float(self.send("VOLTage:LIMit?"))
@@ -83,7 +83,7 @@ class OwonPowerSupply:
         return float(self.send("CURRent?"))
 
     def set_current_limit(self, current):
-        return self.send(f"CURRent:LIMit {current:.3f}")
+        return self.send(f"CURRent:LIMit {current:.3f}") # min 100 mA
 
     def get_current_limit(self):
         return float(self.send("CURRent:LIMit?"))
