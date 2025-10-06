@@ -8,7 +8,7 @@ Tested on Owon SPE3051, using USB connect (virtual COM)
 https://github.com/sergey12malyshev
 '''
 __version__ = "0.0.1"
-__status__ = "Production"
+__date__ = "2025-10-06"
 
 import serial
 
