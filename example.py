@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 ''''
-Example of using the driver SCPI driver for SPE3051 Owon Power supply 
+Example of using the driver SCPI driver for SPE3051 Owon Power supply (30V, 5A, 150W)
 '''
 
 from owon_ps import OwonPowerSupply
@@ -11,8 +11,8 @@ import serial
 import serial.tools.list_ports
 import sys
 
-SPE3051_MAX_VOLTAGE = 30.0
-SPE3051_MAX_CURRENT = 5.0
+SPE3051_MAX_VOLTAGE_V = 30.0
+SPE3051_MAX_CURRENT_A = 5.0
 
 COM_PORT = 'COM7'
 
@@ -44,29 +44,29 @@ owon.on_remote_mode()  # not necessary
 print(f"ID:{owon.get_identity()}")
 owon.output_off()
 
-time.sleep(0.1)
-
-owon.set_voltage_limit(SPE3051_MAX_VOLTAGE)
-owon.set_current_limit(SPE3051_MAX_CURRENT)
+owon.set_voltage_limit(SPE3051_MAX_VOLTAGE_V)
+owon.set_current_limit(SPE3051_MAX_CURRENT_A)
 
 owon.set_voltage(12.5)
 owon.set_current(1.0)
 
-time.sleep(0.1)
+time.sleep(1)
 
 owon.output_on()
 
-time.sleep(0.1)
+time.sleep(1)
 
 print(f"{owon.get_outputState()}")
 print(f"{owon.get_voltage()}")
+print(f"{owon.measure_voltage()}")
 print(f"{owon.get_current()}")
+print(f"{owon.measure_current()}")
 print(f"{owon.get_voltage_limit()}")
 print(f"{owon.get_current_limit()}")
 print(f"{owon.get_power()}")
 print(f"{owon.get_all_parametrs()}")
 
-time.sleep(5)
+time.sleep(2.5)
 
 resetAllParametrs()
 
