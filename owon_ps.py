@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 
 ''''
 Owon Power supply SCPI driver
 The driver is based on the manual: Single Channel DC Power Supply Programming Manual 
 Tested on Owon SPE3051, using USB connect (virtual COM)
+https://github.com/sergey12malyshev
 '''
-__version__ = '0.0.1'
-__author__ = 'https://github.com/sergey12malysh'
+__version__ = "0.0.1"
+__status__ = "Production"
 
 import serial
 
