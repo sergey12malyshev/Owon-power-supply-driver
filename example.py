@@ -37,7 +37,7 @@ if check_com_port(COM_PORT) == False:
 
 owon = OwonPowerSupply(COM_PORT)
 
-print("Start test....")
+print("Start SCPI test....")
 
 owon.on_remote_mode()  # not necessary
 
