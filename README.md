@@ -8,7 +8,7 @@ A standard USB connection is used. The power supply is defined as a virtual COM 
 
 *example.py* - test example of using the module
 
-Description of the control commands used: _pdf\SP_and_SPE_series_programming_manual.pdf
+Description of the control commands used: *_pdf\SP_and_SPE_series_programming_manual.pdf*
 
 ### About repo
 
